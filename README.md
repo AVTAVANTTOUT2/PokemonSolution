@@ -56,6 +56,14 @@ Les tests utilisent **`ASPNETCORE_ENVIRONMENT=Testing`** : SQLite est remplacé 
 | PUT    | /api/pokemons/{id}                  | Modifier un Pokémon           |
 | DELETE | /api/pokemons/{id}                  | Supprimer un Pokémon          |
 
+## Dépôt GitHub
+
+Dépôt **public** : [https://github.com/AVTAVANTTOUT2/PokemonSolution](https://github.com/AVTAVANTTOUT2/PokemonSolution)
+
+```bash
+git clone https://github.com/AVTAVANTTOUT2/PokemonSolution.git
+```
+
 ## Auteur
 
 Elias GABER — BTS SIO SLAM
